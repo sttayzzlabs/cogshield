@@ -1,0 +1,32 @@
+# Binaries
+/cogshield
+/cogshield_linux
+/cogshield_windows.exe
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test artifacts & Honey files
+/var/folders/
+/tmp/cogshield_honey_*
+*.sb.tmp
+
+# OS metadata
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE & Editor files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
